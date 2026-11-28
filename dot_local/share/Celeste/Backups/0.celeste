@@ -2,7 +2,7 @@
 <SaveData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Version>1.4.0.0</Version>
   <Name>Madeline</Name>
-  <Time>53822510000</Time>
+  <Time>76073300000</Time>
   <LastSave>0001-01-01T00:00:00</LastSave>
   <CheatMode>false</CheatMode>
   <AssistMode>false</AssistMode>
@@ -23,26 +23,29 @@
     <PlayAsBadeline>false</PlayAsBadeline>
   </Assists>
   <TheoSisterName>Alex</TheoSisterName>
-  <UnlockedAreas>2</UnlockedAreas>
-  <TotalDeaths>353</TotalDeaths>
-  <TotalStrawberries>5</TotalStrawberries>
+  <UnlockedAreas>3</UnlockedAreas>
+  <TotalDeaths>527</TotalDeaths>
+  <TotalStrawberries>7</TotalStrawberries>
   <TotalGoldenStrawberries>0</TotalGoldenStrawberries>
-  <TotalJumps>1532</TotalJumps>
-  <TotalWallJumps>285</TotalWallJumps>
-  <TotalDashes>825</TotalDashes>
-  <Flags />
+  <TotalJumps>2148</TotalJumps>
+  <TotalWallJumps>416</TotalWallJumps>
+  <TotalDashes>1083</TotalDashes>
+  <Flags>
+    <string>MetTheo</string>
+  </Flags>
   <Poem />
   <RevealedChapter9>false</RevealedChapter9>
-  <LastArea ID="2" Mode="Normal" />
-  <CurrentSession Level="end_0" Time="32751860000" StartedFromBeginning="true" Deaths="214" Dashes="197" DashesAtLevelStart="197" DeathsInCurrentLevel="1" InArea="true" FirstLevel="false" Cassette="true" HeartGem="false" Dreaming="false" ColorGrade="oldsite" LightingAlphaAdd="0" BloomBaseAdd="0" DarkRoomAlpha="0.75" CoreMode="None" GrabbedGolden="false" HitCheckpoint="true">
-    <Area ID="2" Mode="Normal" />
+  <LastArea ID="3" Mode="Normal" />
+  <CurrentSession Level="12-d" Time="19912610000" StartedFromBeginning="true" Deaths="174" Dashes="53" DashesAtLevelStart="51" DeathsInCurrentLevel="16" InArea="true" FirstLevel="false" Cassette="false" HeartGem="false" Dreaming="false" LightingAlphaAdd="0.15" BloomBaseAdd="0" DarkRoomAlpha="0.75" CoreMode="None" GrabbedGolden="false" HitCheckpoint="true">
+    <Area ID="3" Mode="Normal" />
     <RespawnPoint>
-      <X>144</X>
-      <Y>1880</Y>
+      <X>5640</X>
+      <Y>-520</Y>
     </RespawnPoint>
     <Audio>
-      <Music Event="event:/music/lvl2/awake">
+      <Music Event="event:/music/lvl3/clean">
         <Parameters>
+          <MEP Key="progress" Value="1" />
           <MEP Key="layer1" Value="1" />
           <MEP Key="layer2" Value="1" />
           <MEP Key="layer3" Value="1" />
@@ -50,7 +53,7 @@
           <MEP Key="layer6" Value="0" />
         </Parameters>
       </Music>
-      <Ambience Event="event:/env/amb/02_awake">
+      <Ambience Event="event:/env/amb/03_interior">
         <Parameters />
       </Ambience>
     </Audio>
@@ -61,50 +64,51 @@
       <NoRefills>false</NoRefills>
     </Inventory>
     <Flags>
-      <string>evil_maddy_intro</string>
+      <string>oshiro_resort_talked_1</string>
+      <string>oshiro_resort_talked_2</string>
+      <string>oshiro_resort_talked_3</string>
+      <string>oshiro_clutter_door_open</string>
+      <string>oshiro_clutter_0</string>
     </Flags>
     <LevelFlags>
-      <string>start</string>
-      <string>0</string>
-      <string>1</string>
-      <string>2</string>
-      <string>d0</string>
-      <string>d1</string>
-      <string>d2</string>
-      <string>d3</string>
-      <string>d7</string>
-      <string>d8</string>
-      <string>d9</string>
-      <string>d4</string>
-      <string>d5</string>
-      <string>3x</string>
-      <string>3</string>
-      <string>4</string>
-      <string>5</string>
-      <string>6</string>
-      <string>7</string>
-      <string>8</string>
-      <string>9</string>
-      <string>10</string>
-      <string>11</string>
-      <string>12b</string>
-      <string>12</string>
-      <string>13</string>
-      <string>end_0</string>
+      <string>s0</string>
+      <string>s1</string>
+      <string>s2</string>
+      <string>s3</string>
+      <string>0x-a</string>
+      <string>00-a</string>
+      <string>02-a</string>
+      <string>02-b</string>
+      <string>03-a</string>
+      <string>05-a</string>
+      <string>06-a</string>
+      <string>07-a</string>
+      <string>07-b</string>
+      <string>06-b</string>
+      <string>06-c</string>
+      <string>08-c</string>
+      <string>08-b</string>
+      <string>08-a</string>
+      <string>09-b</string>
+      <string>11-a</string>
+      <string>10-c</string>
+      <string>11-c</string>
+      <string>12-c</string>
+      <string>12-d</string>
     </LevelFlags>
     <Strawberries>
-      <EntityID Key="d0:6" />
-      <EntityID Key="d5:12" />
-      <EntityID Key="d2:9" />
-      <EntityID Key="1:1" />
+      <EntityID Key="s2:18" />
+      <EntityID Key="06-a:7" />
     </Strawberries>
     <DoNotLoad>
-      <EntityID Key="d0:31" />
-      <EntityID Key="d0:6" />
-      <EntityID Key="d5:12" />
-      <EntityID Key="d2:11" />
-      <EntityID Key="d2:9" />
-      <EntityID Key="1:1" />
+      <EntityID Key="s2:18" />
+      <EntityID Key="s3:15" />
+      <EntityID Key="s3:16" />
+      <EntityID Key="02-b:32" />
+      <EntityID Key="02-a:9" />
+      <EntityID Key="06-a:7" />
+      <EntityID Key="07-b:2" />
+      <EntityID Key="07-a:11" />
     </DoNotLoad>
     <Keys />
     <Counters />
@@ -116,7 +120,7 @@
       <boolean>false</boolean>
       <boolean>false</boolean>
     </SummitGems>
-    <OldStats ID="2" Cassette="false">
+    <OldStats ID="3" Cassette="false">
       <Modes>
         <AreaModeStats TotalStrawberries="0" Completed="false" SingleRunCompleted="false" FullClear="false" Deaths="0" TimePlayed="0" BestTime="0" BestFullClearTime="0" BestDashes="0" BestDeaths="0" HeartGem="false">
           <Strawberries />
@@ -133,7 +137,7 @@
       </Modes>
     </OldStats>
     <UnlockedCSide>false</UnlockedCSide>
-    <FurthestSeenLevel>end_0</FurthestSeenLevel>
+    <FurthestSeenLevel>12-d</FurthestSeenLevel>
     <BeatBestTime>false</BeatBestTime>
   </CurrentSession>
   <Areas>
@@ -176,7 +180,7 @@
     </AreaStats>
     <AreaStats ID="2" Cassette="true">
       <Modes>
-        <AreaModeStats TotalStrawberries="4" Completed="false" SingleRunCompleted="false" FullClear="false" Deaths="214" TimePlayed="32784160000" BestTime="0" BestFullClearTime="0" BestDashes="0" BestDeaths="0" HeartGem="false">
+        <AreaModeStats TotalStrawberries="4" Completed="true" SingleRunCompleted="true" FullClear="false" Deaths="214" TimePlayed="35111970000" BestTime="34766360000" BestFullClearTime="0" BestDashes="216" BestDeaths="214" HeartGem="false">
           <Strawberries>
             <EntityID Key="d0:6" />
             <EntityID Key="d5:12" />
@@ -185,6 +189,7 @@
           </Strawberries>
           <Checkpoints>
             <string>3</string>
+            <string>end_3</string>
           </Checkpoints>
         </AreaModeStats>
         <AreaModeStats TotalStrawberries="0" Completed="false" SingleRunCompleted="false" FullClear="false" Deaths="0" TimePlayed="0" BestTime="0" BestFullClearTime="0" BestDashes="0" BestDeaths="0" HeartGem="false">
@@ -199,9 +204,14 @@
     </AreaStats>
     <AreaStats ID="3" Cassette="false">
       <Modes>
-        <AreaModeStats TotalStrawberries="0" Completed="false" SingleRunCompleted="false" FullClear="false" Deaths="0" TimePlayed="0" BestTime="0" BestFullClearTime="0" BestDashes="0" BestDeaths="0" HeartGem="false">
-          <Strawberries />
-          <Checkpoints />
+        <AreaModeStats TotalStrawberries="2" Completed="false" SingleRunCompleted="false" FullClear="false" Deaths="174" TimePlayed="19922980000" BestTime="0" BestFullClearTime="0" BestDashes="0" BestDeaths="0" HeartGem="false">
+          <Strawberries>
+            <EntityID Key="s2:18" />
+            <EntityID Key="06-a:7" />
+          </Strawberries>
+          <Checkpoints>
+            <string>08-a</string>
+          </Checkpoints>
         </AreaModeStats>
         <AreaModeStats TotalStrawberries="0" Completed="false" SingleRunCompleted="false" FullClear="false" Deaths="0" TimePlayed="0" BestTime="0" BestFullClearTime="0" BestDashes="0" BestDeaths="0" HeartGem="false">
           <Strawberries />
