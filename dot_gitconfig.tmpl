@@ -1,7 +1,6 @@
 [user]
     name = {{ .name }}
     email = {{ .default_email }}
-    signingkey = 0x{{ .gpg_full_fingerprint | lower }}
 
 [alias]
     # Switch to personal email for this repository
@@ -36,18 +35,12 @@
     prompt = false
     trustExitCode = true
 
-[commit]
-    gpgsign = false
-
 [advice]
     ignoreHook = false
     ignoredHook = false
 
 [pull]
     ff = only
-
-[tag]
-    gpgsign = true
 
 [gitsign]
     connectorID = https://github.com/login/oauth

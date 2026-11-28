@@ -12,10 +12,6 @@ default_email = {{ $work_email | quote }}
 {{- else }}
 default_email = {{ $personal_email | quote }}
 {{- end }}
-# Your actual GPG key information
-gpg_main_key = "42239C515C9B9841"
-gpg_auth_subkey = "D0EEB58986755E7A"
-gpg_full_fingerprint = "30EE9BFEC3FD0B37F9088DBE42239C515C9B9841"
 
 # External repositories for Neovim plugins
 [".config/nvim/plugged/completion-nvim"]
