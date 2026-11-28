@@ -1,14 +1,6 @@
 [user]
-    name = {{ .name }}
-    email = {{ .default_email }}
-
-[alias]
-    # Switch to personal email for this repository
-    personal = "config user.email {{ .personal_email }}"
-    # Switch to work email for this repository  
-    work = "config user.email {{ .work_email }}"
-    # Show current email
-    whoami = "config user.email"
+    name = Dan Yeaw
+    email = dan@yeaw.me
 
 [push]
     default = simple
